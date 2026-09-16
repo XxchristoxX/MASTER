@@ -1,0 +1,26 @@
+# Entornos virtuales y caché de Python
+venv/
+python_embed/
+__pycache__/
+*.pyc
+*.pyo
+
+# Secretos y credenciales
+.env
+credentials_LISEZ_MOI.txt
+*.key
+*.pem
+
+# Caché y temporales de Jarvis
+.jarvis_cache_version
+jarvis_tts_*.mp3
+
+# Instaladores y binarios
+unins000.dat
+unins000.exe
+
+# Archivos de configuración que puedan contener claves
+jarvis_config.json
+jarvis_memoire.json
+jarvis_model_config.json
+jarvis_update.json
